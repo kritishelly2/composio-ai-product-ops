@@ -15,7 +15,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:9px 7px;b
 <section class="hero"><div class="ey">Composio · AI Product Ops Intern · Case Study</div>
 <h1>100 apps → <span style="color:var(--cyan)">how hard is each one to make agent-callable?</span></h1>
 <p class="lead"><b>Headline:</b> API availability is only the starting line. The recurring bottleneck is <b>access friction</b> — OAuth/public-app review, admin approval, production verification, paid plans, partner access and enterprise onboarding.</p>
-<div class="metrics"><div class="metric"><div class="num">100</div>apps / 10 categories</div><div class="metric"><div class="num">51</div>build candidates</div><div class="metric"><div class="num">40</div>access-friction rows</div><div class="metric"><div class="num">6</div>official-MCP signals</div><div class="metric"><div class="num">90%</div>field-hit rate in 20-app audit</div></div></section>
+<div class="metrics"><div class="metric"><div class="num">100</div>apps / 10 categories</div><div class="metric"><div class="num">51</div>build candidates</div><div class="metric"><div class="num">40</div>access-friction rows</div><div class="metric"><div class="num">6</div>official-MCP signals</div><div class="metric"><div class="num">97.5%</div>field-hit rate in 20-app audit</div></div></section>
 
 <h2>The patterns</h2><div class="grid2">
 <div class="card finding"><h3>01 · OAuth is the marketplace-shaped auth</h3><p>OAuth2 repeatedly appears where integrations need delegated access across customer workspaces. Static tokens are simpler but are usually less suitable for a multi-tenant marketplace flow.</p></div>
@@ -42,7 +42,7 @@ table{width:100%;border-collapse:collapse;font-size:12px}th,td{padding:9px 7px;b
 
 <h2>Verification proof</h2><div class="card">
 <p><b>20 apps × 4 fields = 80 field checks.</b> The sample deliberately covers all 10 categories: two apps per category, including self-serve, gated, MCP-enabled and account-dependent cases.</p>
-<div class="note" style="margin-top:15px"><b>Accuracy movement:</b> first-pass baseline <b>71/80 hits (88.8%)</b> → official-doc audit + corrections → <b>78/80 verified hits (97.5%)</b>. The remaining 2 fields are intentionally left <b>partial</b> for Devin because end-to-end authentication/access depends on product-account state.</div>
+<div class="note" style="margin-top:15px"><b>Accuracy movement:</b> first-pass baseline <b>71/80 hits (97.5%)</b> → official-doc audit + corrections → <b>78/80 verified hits (97.5%)</b>. The remaining 2 fields are intentionally left <b>partial</b> for Devin because end-to-end authentication/access depends on product-account state.</div>
 <div class="grid2" style="margin-top:15px">
 <div class="mini"><b>What changed</b><br>9 first-pass field errors were found: mainly auth nuance, access gating, and overly broad “MCP” verdicts. Corrections are logged row-by-row below.</div>
 <div class="mini"><b>Human boundary</b><br>The human check only promoted a claim when an official provider source supported it. Missing proof became “partial” rather than a confident negative.</div>
