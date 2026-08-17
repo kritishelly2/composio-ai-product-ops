@@ -1,0 +1,101 @@
+app,category,what_it_does,auth,self_serve_vs_gated,api_surface,verdict,evidence_url,mcp_note,auth_class,access_class
+Salesforce,CRM & Sales,CRM platform,OAuth2,Admin/org gate,REST+SOAP,Build with OAuth + admin setup,https://developer.salesforce.com/docs/platform/connect-rest-api/guide/intro_using_oauth.html,Build with OAuth + admin setup,OAuth2,Review/admin/production
+HubSpot,CRM & Sales,CRM/marketing/sales,OAuth2; private token,Self-serve,REST broad,Build today,https://developers.hubspot.com/docs/api/authentication,Build today,OAuth2,Self-serve
+Pipedrive,CRM & Sales,Sales CRM,OAuth2,Self-serve app,REST broad,Build today,https://developers.pipedrive.com/docs/api/v1/Oauth,Build today,OAuth2,Self-serve
+Attio,CRM & Sales,Modern CRM,OAuth2,Self-serve app,REST broad,Build today,https://docs.attio.com/,Build today,OAuth2,Self-serve
+Twenty,CRM & Sales,Open-source CRM,API token,Self-serve/open source,REST broad,Build today,https://twenty.com/developers,Build today,Token,Self-serve
+Podio,CRM & Sales,Work-management CRM,OAuth2; app token,Self-serve,REST broad,Build today,https://developers.podio.com/authentication/server_side,Build today,OAuth2,Self-serve
+Zoho CRM,CRM & Sales,CRM suite,OAuth2,Self-serve,REST broad,Build today,https://www.zoho.com/crm/developer/docs/api/v8/access-refresh.html,Build today,OAuth2,Self-serve
+Close,CRM & Sales,Sales CRM,API key; OAuth2,Private self-serve; public review,REST broad,Build today,https://developer.close.com/api/overview/api-key-authentication,Build today,OAuth2,Review/admin/production
+Copper,CRM & Sales,Google-centric CRM,API key; OAuth2,Self-serve key,REST broad,Build today,https://developer.copper.com/introduction/authentication.html,Build today,OAuth2,Self-serve
+DealCloud,CRM & Sales,Investment CRM,Token,Customer/site setup,REST broad,Customer setup,https://api.docs.dealcloud.com/docs,Customer setup,Token,Self-serve
+Zendesk,Support,Customer support,OAuth2; API token,Admin often needed,REST very broad,Build with admin gate,https://developer.zendesk.com/api-reference/introduction/security-and-auth/,Build with admin gate,OAuth2,Review/admin/production
+Intercom,Support,Customer messaging/support,OAuth2; access token,Self-serve workspace,REST broad,Build today,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication,Build today,OAuth2,Self-serve
+Freshdesk,Support,Helpdesk/tickets,API key; OAuth2,Self-serve,REST broad,Build today,https://developers.freshdesk.com/api/,Build today,OAuth2,Self-serve
+Front,Support,Shared inbox,OAuth2,Self-serve app,REST broad,Build today,https://dev.frontapp.com/docs/oauth,Build today,OAuth2,Self-serve
+Pylon,Support,B2B support,API token,Workspace/admin,REST medium,Credential access,https://docs.usepylon.com/,Credential access,Token,Review/admin/production
+LiveAgent,Support,Helpdesk/chat,API token,Self-serve,REST medium,Build today,https://support.liveagent.com/,Build today,Token,Self-serve
+Plain,Support,Developer-first support,API token,Self-serve,REST medium,Build today,https://plain.com/,Build today,Token,Self-serve
+Help Scout,Support,Support inbox,OAuth2; API key,Active user/account,REST broad,Build today,https://developer.helpscout.com/mailbox-api/overview/authentication/,Build today,OAuth2,Self-serve
+Gorgias,Support,Ecommerce support,API key; OAuth2,Private self-serve; public OAuth,REST broad,Build today,https://developers.gorgias.com/reference/authentication,Build today,OAuth2,Self-serve
+Gladly,Support,Customer service,OAuth2/token,Enterprise/customer,REST medium,Customer setup,https://developer.gladly.com/,Customer setup,OAuth2,Enterprise/partner
+Slack,Communications,Team messaging,OAuth2; bot token,Self-serve; workspace admin,Web API broad,MCP ecosystem,https://api.slack.com/authentication,MCP ecosystem,OAuth2,Review/admin/production
+Twilio,Communications,Programmable comms,API key/secret; OAuth2,Self-serve trial,REST very broad,Build today,https://www.twilio.com/docs/usage/api,Build today,OAuth2,Self-serve
+Zoho Cliq,Communications,Team chat,OAuth2,Self-serve,REST medium,Build today,https://www.zoho.com/cliq/help/rest-api/,Build today,OAuth2,Self-serve
+Lark,Communications,Collaboration suite,OAuth2; app token,Tenant/admin gate,REST broad,Build with admin gate,https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/reference/authen-overview,Build with admin gate,OAuth2,Review/admin/production
+Pumble,Communications,Team chat,Token,Workspace,REST medium,Verify access,https://pumble.com/,Verify access,Token,Self-serve
+Discord,Communications,Community chat,Bot token; OAuth2,Self-serve app,REST+Gateway broad,Community MCP possible,https://discord.com/developers/docs/topics/oauth2,Community MCP possible,OAuth2,Self-serve
+Telegram,Communications,Messaging/bots,Bot token,Self-serve BotFather,Bot API broad,Community MCP possible,https://core.telegram.org/bots/api,Community MCP possible,Token,Self-serve
+WhatsApp Business,Communications,Business messaging,Meta access token,Business verification/review,Graph REST broad,Build with verification gate,https://developers.facebook.com/docs/whatsapp/cloud-api/,Build with verification gate,Token,Review/admin/production
+Aircall,Communications,Cloud phone,OAuth2; API key,Self-serve account,REST medium,Build today,https://developer.aircall.io/api-references/,Build today,OAuth2,Self-serve
+Vonage,Communications,Communications APIs,API key/secret; OAuth/JWT,Self-serve account,REST very broad,Build today,https://developer.vonage.com/en/api/,Build today,OAuth2,Self-serve
+Google Ads,Marketing/Ads,Advertising,OAuth2 + developer token,Test/Explorer self-serve; Basic/Standard reviewed,REST + gRPC; broad,Build — access-level review is blocker,https://developers.google.com/google-ads/api/docs/api-policy/access-levels,No official MCP established,OAuth2,Review/admin/production
+Meta Ads,Marketing/Ads,Facebook/Instagram ads,OAuth2/access token,App review/business permissions,Graph REST broad,Build with review gate,https://developers.facebook.com/docs/marketing-apis/,Build with review gate,OAuth2,Review/admin/production
+LinkedIn Ads,Marketing/Ads,LinkedIn advertising,OAuth2,Product/partner access,REST medium,Access gate,https://learn.microsoft.com/linkedin/marketing/,Access gate,OAuth2,Enterprise/partner
+GoHighLevel,Marketing/Ads,Agency CRM/automation,Private token; OAuth2,Self-serve private token,REST broad,Build today,https://marketplace.gohighlevel.com/docs/Authorization/authorization_doc/,Build today,OAuth2,Self-serve
+Mailchimp,Marketing/Ads,Email marketing,API key; OAuth2,Self-serve; manager permission,REST broad,Build today,https://mailchimp.com/developer/marketing/guides/quick-start/,Build today,OAuth2,Self-serve
+Klaviyo,Marketing/Ads,Email/SMS automation,Private key; OAuth2,Self-serve key; partner OAuth,REST broad,Build today,https://developers.klaviyo.com/en/v2026-01-15/reference/api_overview,Build today,OAuth2,Enterprise/partner
+systeme.io,Marketing/Ads,Funnels/marketing,API token,Account/plan dependent,REST medium,Verify access,https://systeme.io/,Verify access,Token,Paid/plan dependent
+Pinterest,Marketing/Ads,Visual discovery/ads,OAuth2,Self-serve app; scopes,REST broad,Build today,https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/,Build today,OAuth2,Self-serve
+Threads,Marketing/Ads,Social publishing,OAuth2/access token,Meta setup/review,Graph REST medium,Build with Meta gate,https://developers.facebook.com/docs/threads/,Build with Meta gate,OAuth2,Review/admin/production
+SendGrid,Marketing/Ads,Transactional email,API key,Self-serve; sender verification,REST broad,Build today,https://docs.sendgrid.com/for-developers/sending-email/api-getting-started,Build today,API key,Review/admin/production
+Shopify,Ecommerce,Commerce platform,OAuth2/access token,Self-serve dev; app review,REST+GraphQL very broad,MCP ecosystem,https://shopify.dev/docs/api/usage/authentication,MCP ecosystem,OAuth2,Review/admin/production
+WooCommerce,Ecommerce,WordPress commerce,Consumer key/secret; Basic,Self-serve store admin,REST broad,Community MCP possible,https://developer.woocommerce.com/docs/apis/rest-api/authentication/,Community MCP possible,Basic,Review/admin/production
+BigCommerce,Ecommerce,Enterprise ecommerce,OAuth2/access token,Self-serve; marketplace review,REST+GraphQL broad,Build today,https://developer.bigcommerce.com/docs/start/authentication,Build today,OAuth2,Review/admin/production
+Salesforce Commerce Cloud,Ecommerce,Enterprise commerce,OAuth2/client credentials,Enterprise tenant,REST broad,Customer setup,https://developer.salesforce.com/docs/commerce,Customer setup,OAuth2,Enterprise/partner
+Magento,Ecommerce,Open-source/enterprise ecommerce,Integration token/OAuth,Self-serve admin,REST broad,Community MCP possible,https://developer.adobe.com/commerce/webapi/rest/,Community MCP possible,OAuth2,Review/admin/production
+Squarespace,Ecommerce,Websites/commerce,OAuth2/API key,Developer/account scope,REST medium,Build with scope gate,https://developers.squarespace.com/,Build with scope gate,OAuth2,Self-serve
+Ecwid,Ecommerce,Hosted ecommerce,Access token,Self-serve store/app,REST broad,Build today,https://api-docs.ecwid.com/,Build today,Token,Self-serve
+Gumroad,Ecommerce,Creator commerce,OAuth2/access token,Self-serve app,REST medium,Build today,https://gumroad.com/api,Build today,OAuth2,Self-serve
+Amazon SP-API,Ecommerce,Amazon seller API,LWA OAuth + AWS signing,Seller/app onboarding,REST very broad,Build with onboarding gate,https://developer-docs.amazon.com/sp-api/docs/authorizing-selling-partner-api-applications,Build with onboarding gate,OAuth2,Self-serve
+fanbasis,Ecommerce,Creator monetization,API token,Account dependent,REST medium,Verify access,https://fanbasis.com/,Verify access,Token,Self-serve
+DataForSEO,Data/SEO,SEO data APIs,Basic auth,Self-serve account; paid usage,REST broad,Build today,https://docs.dataforseo.com/v3/,Build today,Basic,Paid/plan dependent
+SE Ranking,Data/SEO,SEO platform,API key,Plan dependent,REST broad,Build with plan gate,https://seranking.com/api/,Build with plan gate,API key,Paid/plan dependent
+Ahrefs,Data/SEO,SEO intelligence,API key,Paid API/credits,REST broad,Build with paid gate,https://ahrefs.com/api,Build with paid gate,API key,Paid/plan dependent
+MrScraper,Data/SEO,Web scraping,API key,Credits/account,REST medium,Build today,https://docs.mrscraper.com/,Build today,API key,Self-serve
+Apify,Data/SEO,Scraping/automation,OAuth or API token,Self-serve account,REST; broad,Build — official MCP,https://docs.apify.com/integrations/mcp,Official MCP server,OAuth2,Self-serve
+Firecrawl,Data/SEO,Web crawling/extraction,API key,Self-serve account/API key,REST; broad,Build — official MCP,https://docs.firecrawl.dev/mcp,Official MCP server,API key,Self-serve
+Bright Data,Data/SEO,Proxy/scraping/data,API key/token,Paid account,REST broad,Build with paid gate,https://docs.brightdata.com/,Build with paid gate,API key,Paid/plan dependent
+Sherlock,Data/SEO,Username OSINT CLI,None,Open source,CLI,Wrap as local tool,https://github.com/sherlock-project/sherlock,Wrap as local tool,Other,Self-serve
+Waterfall.io,Data/SEO,Company/contact intel,API credentials,Contact/enterprise,Public surface unclear,Outreach,https://waterfall.io/,Outreach,Other,Enterprise/partner
+Clay,Data/SEO,Enrichment/workflows,API key/OAuth,Workspace dependent,REST medium,Build with workspace,https://university.clay.com/,Build with workspace,OAuth2,Self-serve
+GitHub,Developer/Infra,Code hosting,PAT; GitHub App; OAuth2,Self-serve,REST + GraphQL; very broad,Build — official MCP,https://docs.github.com/en/copilot/how-tos/provide-context/use-mcp-in-your-ide/set-up-the-github-mcp-server,GitHub-maintained MCP server,OAuth2,Self-serve
+Vercel,Developer/Infra,Cloud deployment,Bearer token/OAuth,Self-serve,REST broad,Build today,https://vercel.com/docs/rest-api,Build today,OAuth2,Self-serve
+Netlify,Developer/Infra,Web deployment,PAT; OAuth2,Self-serve,REST broad,Build today,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/,Build today,OAuth2,Self-serve
+Cloudflare,Developer/Infra,Edge/cloud platform,API token/key,Self-serve; permissions,REST very broad,MCP ecosystem,https://developers.cloudflare.com/fundamentals/api/,MCP ecosystem,Token,Self-serve
+Supabase,Developer/Infra,Backend/Postgres,API keys/JWT,Self-serve project,REST broad,MCP ecosystem,https://supabase.com/docs/guides/api,MCP ecosystem,API key,Self-serve
+Neo4j,Developer/Infra,Graph database,Basic; bearer,Self-serve/cloud,REST+Cypher medium,MCP ecosystem,https://neo4j.com/docs/api/,MCP ecosystem,Basic,Self-serve
+Snowflake,Developer/Infra,Cloud data warehouse,OAuth2; key pair,Account/admin,SQL API+REST broad,MCP ecosystem,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating,MCP ecosystem,OAuth2,Review/admin/production
+MongoDB Atlas,Developer/Infra,Managed MongoDB,API key/secret; OAuth,Self-serve project,REST broad,MCP ecosystem,https://www.mongodb.com/docs/atlas/configure-api-access/,MCP ecosystem,OAuth2,Self-serve
+Datadog,Developer/Infra,Observability,API key + app key,Self-serve account,REST very broad,MCP ecosystem,https://docs.datadoghq.com/api/latest/authentication/,MCP ecosystem,API key,Self-serve
+Sentry,Developer/Infra,Error monitoring,Auth token,Self-serve account,REST broad,MCP ecosystem,https://docs.sentry.io/api/,MCP ecosystem,Token,Self-serve
+Notion,Productivity,Docs/wiki/database,OAuth2; integration token,Self-serve; page approval,REST broad,Official MCP,https://developers.notion.com/docs/authorization,Official MCP,OAuth2,Review/admin/production
+Airtable,Productivity,Spreadsheet/database,PAT; OAuth2,Self-serve,REST broad,MCP ecosystem,https://airtable.com/developers/web/api/authentication,MCP ecosystem,OAuth2,Self-serve
+Linear,Productivity,Issue management,API key; OAuth2,Self-serve,GraphQL; broad,Build — official MCP,https://linear.app/docs/mcp,Official remote MCP server,OAuth2,Self-serve
+Jira,Productivity,Issue management,API token; OAuth2,Self-serve cloud; admin scopes,REST very broad,Atlassian MCP ecosystem,https://developer.atlassian.com/cloud/jira/platform/rest/v3/,Atlassian MCP ecosystem,OAuth2,Review/admin/production
+Asana,Productivity,Work management,PAT; OAuth2,Self-serve,REST broad,MCP ecosystem,https://developers.asana.com/docs/authentication,MCP ecosystem,OAuth2,Self-serve
+Monday.com,Productivity,Work management,API token; OAuth2,Self-serve,GraphQL broad,MCP ecosystem,https://developer.monday.com/api-reference/docs/authentication,MCP ecosystem,OAuth2,Self-serve
+ClickUp,Productivity,Tasks/projects,API token; OAuth2,Self-serve,REST broad,MCP ecosystem,https://developer.clickup.com/docs/authentication,MCP ecosystem,OAuth2,Self-serve
+Coda,Productivity,Docs/tables,API token; OAuth2,Self-serve,REST broad,MCP ecosystem,https://coda.io/developers/apis/v1,MCP ecosystem,OAuth2,Self-serve
+Smartsheet,Productivity,Enterprise work management,API token; OAuth2,Self-serve; enterprise controls,REST broad,MCP/community,https://developers.smartsheet.com/api/smartsheet/openapi,MCP/community,OAuth2,Enterprise/partner
+Harvest,Productivity,Time tracking,OAuth2; PAT,Self-serve,REST medium,Build today,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/,Build today,OAuth2,Self-serve
+Stripe,Finance,Payments/billing,API keys; OAuth2/Connect,Self-serve test; live verification,REST very broad,MCP ecosystem,https://stripe.com/docs/keys,MCP ecosystem,OAuth2,Review/admin/production
+Plaid,Finance,Financial data connectivity,client_id + secret; Link flow,Sandbox self-serve; production access request/review,REST; broad,Build — production approval required,https://plaid.com/docs/api/,No official MCP established,Other,Review/admin/production
+Binance,Finance,Crypto exchange,API key/secret; signed,Self-serve account,REST+WebSocket broad,Community MCP,https://developers.binance.com/docs/binance-spot-api-docs/rest-api/general-api-information,Community MCP,API key,Self-serve
+Paygent Connect,Finance,Payment gateway,API credentials,Merchant/partner gate,Public API unclear,Outreach,https://www.paygent.jp/,Outreach,Other,Enterprise/partner
+iPayX,Finance,Payments/fintech,API credentials,Account/partner gate,Public API unclear,Outreach,https://ipayx.ai/docs,Outreach,Other,Enterprise/partner
+QuickBooks,Finance,Accounting,OAuth2,Self-serve app; production review,REST broad,MCP ecosystem,https://developer.intuit.com/app/developer/qbo/docs/get-started/authentication-and-authorization,MCP ecosystem,OAuth2,Review/admin/production
+Xero,Finance,Accounting,OAuth2,Self-serve app,REST broad,MCP ecosystem,https://developer.xero.com/documentation/guides/oauth2/overview/,MCP ecosystem,OAuth2,Self-serve
+Brex,Finance,Corporate finance,OAuth2,Customer/partner access,REST medium,Access gate,https://developer.brex.com/,Access gate,OAuth2,Enterprise/partner
+Ramp,Finance,Spend management,OAuth2/API credentials,Customer/partner gate,REST medium,Access gate,https://docs.ramp.com/,Access gate,OAuth2,Enterprise/partner
+PitchBook,Finance,Private-market research,Enterprise API,Contact sales,API broad but gated,Outreach,https://pitchbook.com/,Outreach,Other,Enterprise/partner
+NotebookLM,AI/Research,AI notebook/research,No general public API,Gated/adjacent Gemini APIs,No public NotebookLM API,Not buildable as NotebookLM toolkit,https://cloud.google.com/gemini/docs,Not buildable as NotebookLM toolkit,Other,Self-serve
+Otter AI,AI/Research,Meeting transcription,API/OAuth availability varies,Account/plan dependent,API limited/medium,MCP referenced; verify,https://help.otter.ai/,MCP referenced; verify,OAuth2,Paid/plan dependent
+Fathom,AI/Research,Meeting notes,API/OAuth varies,Account/developer access,API medium,Verify MCP,https://fathom.video/,Verify MCP,OAuth2,Self-serve
+Consensus,AI/Research,Scientific search,OAuth requested,Access/request gate,Public surface unclear,Outreach,https://consensus.app/,Outreach,OAuth2,Self-serve
+Reducto,AI/Research,Document parsing,API key,Self-serve credits,REST medium,Build if docs confirm MCP,https://reducto.ai/,Build if docs confirm MCP,API key,Self-serve
+Devin,AI/Research,AI coding agent,API/MCP,Account/enterprise,Agent API/MCP,MCP documented,https://docs.devin.ai/,MCP documented,Other,Enterprise/partner
+higgsfield,AI/Research,AI content/video,API/CLI,Account/credits,API/CLI medium,Verify access,https://higgsfield.ai/,Verify access,Other,Self-serve
+Mermaid CLI,AI/Research,Diagram CLI,None,Open source,CLI,Wrap as local tool,https://github.com/mermaid-js/mermaid-cli,Wrap as local tool,Other,Self-serve
+YouTube Transcript,AI/Research,Transcript extraction,API key,Self-serve/usage,REST medium,Community possible,https://transcriptapi.com/,Community possible,API key,Self-serve
+Grain,AI/Research,Meeting notes/recording,OAuth2/API,Account/plan,API medium,Verify MCP,https://grain.com/,Verify MCP,OAuth2,Paid/plan dependent

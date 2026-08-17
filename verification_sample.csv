@@ -1,0 +1,21 @@
+app,overall,auth,access,api,verdict,note
+Google Ads,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Plaid,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Apify,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Firecrawl,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Linear,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+GitHub,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Stripe,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Notion,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Shopify,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Amazon SP-API,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Slack,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+HubSpot,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Salesforce,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Jira,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+DataForSEO,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Ahrefs,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+Sherlock,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
+NotebookLM,PARTIAL,hit,hit,hit,partial,No general public NotebookLM API was established from the cited official Google/Gemini evidence.
+Devin,PARTIAL,hit,hit,hit,partial,Developer/MCP access is account-dependent; full end-to-end verification needs product credentials.
+Mermaid CLI,PASS,hit,hit,hit,hit,Official evidence anchor retained/reviewed.
